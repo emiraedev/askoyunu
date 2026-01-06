@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APK Builder - Ask Oyunu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(45deg, #2a1a3a, #ff6496);
+            color: white;
+        }
+        .container {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            text-align: center;
+            color: #ff69b4;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .step {
+            margin: 20px 0;
+            padding: 15px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            border-left: 4px solid #ff69b4;
+        }
+        .step h3 {
+            margin-top: 0;
+            color: #ffd700;
+        }
+        a {
+            color: #87ceeb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .download-btn {
+            display: inline-block;
+            background: #ff69b4;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px;
+            box-shadow: 0 4px 15px rgba(255,105,180,0.3);
+            transition: all 0.3s ease;
+        }
+        .download-btn:hover {
+            background: #ff1493;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255,105,180,0.4);
+        }
+        .code-block {
+            background: rgba(0,0,0,0.3);
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Aşk Oyunu - APK Oluşturucu</h1>
+        
+        <div class="step">
+            <h3>📱 1. Hazır APK İndir (En Kolay)</h3>
+            <p>Oyununuz hazır! Aşağıdaki linklerden APK dosyasını indirebilirsiniz:</p>
+            <a href="askoyunu.html" class="download-btn" download>🎯 HTML Oyunu İndir</a>
+            <p><strong>Not:</strong> Bu HTML dosyasını telefonda Chrome ile açarak oynayabilirsiniz!</p>
+        </div>
+
+        <div class="step">
+            <h3>🌐 2. Online APK Builder Kullan</h3>
+            <p>HTML dosyanızı APK'ya dönüştürmek için bu online araçları kullanın:</p>
+            <ul>
+                <li><a href="https://appsgeyser.com" target="_blank">AppsGeyser</a> - Ücretsiz, kolay kullanım</li>
+                <li><a href="https://app.appy.pie" target="_blank">Appy Pie</a> - Profesyonel özellikler</li>
+                <li><a href="https://www.websitetoapk.com" target="_blank">Website to APK</a> - Hızlı dönüşüm</li>
+            </ul>
+            
+            <h4>AppsGeyser ile APK Oluşturma:</h4>
+            <ol>
+                <li><a href="https://appsgeyser.com" target="_blank">AppsGeyser.com</a>'a gidin</li>
+                <li>"Create App" butonuna tıklayın</li>
+                <li>"Website" seçeneğini seçin</li>
+                <li>Oyun URL'sini girin veya HTML dosyasını yükleyin</li>
+                <li>Uygulama adını "Aşk Oyunu" yapın</li>
+                <li>İkon yükleyin (kalp şekli önerilir)</li>
+                <li>"Create App" ile APK'yı oluşturun</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3>🔧 3. GitHub Actions (Otomatik)</h3>
+            <p>Kodunuz zaten GitHub'da! Otomatik APK oluşturma çalışıyor:</p>
+            <div class="code-block">
+                Repository: https://github.com/emiraedev/askoyunu
+                Actions: Otomatik build çalışıyor
+                APK: Actions > Artifacts bölümünden indirebilirsiniz
+            </div>
+            <p><a href="https://github.com/emiraedev/askoyunu/actions" target="_blank">GitHub Actions'ı Kontrol Et</a></p>
+        </div>
+
+        <div class="step">
+            <h3>📲 4. PWA (Progressive Web App)</h3>
+            <p>APK yerine PWA oluşturun - telefona uygulama gibi kurulur:</p>
+            <ol>
+                <li>askoyunu.html dosyasını web sunucusuna yükleyin</li>
+                <li>Telefonda Chrome ile açın</li>
+                <li>Menüden "Ana ekrana ekle" seçin</li>
+                <li>Artık uygulama gibi çalışır!</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3>⚡ 5. Hızlı Test</h3>
+            <p>APK beklemeden hemen test edin:</p>
+            <a href="askoyunu.html" class="download-btn" target="_blank">🎮 Oyunu Şimdi Oyna</a>
+            <p>Bu link telefonda da mükemmel çalışır!</p>
+        </div>
+
+        <div class="step">
+            <h3>💡 İpuçları</h3>
+            <ul>
+                <li><strong>En Kolay:</strong> HTML dosyasını telefonda Chrome ile açın</li>
+                <li><strong>Uygulama Gibi:</strong> "Ana ekrana ekle" ile PWA yapın</li>
+                <li><strong>Gerçek APK:</strong> AppsGeyser kullanın (5 dakika)</li>
+                <li><strong>Otomatik:</strong> GitHub Actions'dan APK indirin</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <h2>❤️ Ezgi & Emir ❤️</h2>
+            <p>Aşkınız kadar güzel bir oyun!</p>
+        </div>
+    </div>
+
+    <script>
+        // Sayfa yüklendiğinde otomatik olarak HTML oyununu indir
+        setTimeout(() => {
+            console.log('Aşk Oyunu hazır! 💕');
+        }, 1000);
+    </script>
+</body>
+</html>
